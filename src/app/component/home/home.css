@@ -1,0 +1,49 @@
+/* Estilo para o botão com id="botao01" */
+#botao01 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #0b84ff 0%, #00b4ff 100%);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(11,132,255,0.18);
+    cursor: pointer;
+    transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+    user-select: none;
+}
+
+/* Interações */
+#botao01:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 32px rgba(11,132,255,0.20);
+}
+
+#botao01:active {
+    transform: translateY(0);
+    box-shadow: 0 8px 18px rgba(11,132,255,0.16);
+}
+
+#botao01:focus {
+    outline: 3px solid rgba(0,180,255,0.18);
+    outline-offset: 3px;
+}
+
+/* Estado desabilitado */
+#botao01:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Se usar ícones SVG dentro do botão */
+#botao01 svg {
+    width: 1em;
+    height: 1em;
+    vertical-align: middle;
+}
